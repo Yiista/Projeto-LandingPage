@@ -1,11 +1,11 @@
 .py-base {
-    padding-bottom: var(--py-base);
+    padding-block: var(--py-base);
 }
 .py-lg {
-    padding-bottom: var(--py-lg);
+    padding-block: var(--py-lg);
 }
 .py-xl {
-    padding-bottom: var(--py-xl);
+    padding-block: var(--py-xl);
 }
 
 .px-xl {
@@ -31,8 +31,16 @@
     display: flex;
 }
 
-.gap {
+.items-center{
+    align-items: center;
+}
+
+.gap-1 {
     gap: 1rem;
+}
+
+.gap-1\.5{
+    gap: 1.5rem;
 }
 
 .grid {
