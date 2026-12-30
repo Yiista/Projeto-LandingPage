@@ -9,34 +9,34 @@ a.social{
     background-clip: initial;
 
     &[aria-label="tiktok"]{
-        --bg-img: url(/assets/icon/tiktok.svg);
+        --bg-img: url(assets/icon/tiktok.svg);
 
         &:hover{
-            background-image: url(/assets/icon/tiktok-hover.svg);
+            background-image: url(assets/icon/tiktok-hover.svg);
         }
     }
 
     &[aria-label="twitter"]{
-        background-image: url(/assets/icon/twitter.svg);
+        background-image: url(assets/icon/twitter.svg);
 
         &:hover{
-            background-image: url(/assets/icon/twitter-hover.svg);
+            background-image: url(assets/icon/twitter-hover.svg);
         }
     }
 
     &[aria-label="instagram"]{
-        background-image: url(/assets/icon/instagram.svg);
+        background-image: url(assets/icon/instagram.svg);
 
         &:hover{
-            background-image: url(/assets/icon/instagram-hover.svg);
+            background-image: url(assets/icon/instagram-hover.svg);
         }
     }
 
     &[aria-label="discord"]{
-        background-image: url(/assets/icon/discord.svg);
+        background-image: url(assets/icon/discord.svg);
 
         &:hover{
-            background-image: url(/assets/icon/discord-hover.svg);
+            background-image: url(assets/icon/discord-hover.svg);
         }
     }
 }
